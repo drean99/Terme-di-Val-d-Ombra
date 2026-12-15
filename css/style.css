@@ -849,3 +849,7 @@ p { margin: 0 0 1.2em; }
 }
 
 
+
+/* Ritratti fotografici reali dello staff */
+.member__portrait--photo img,
+.member:hover .member__portrait--photo img { opacity: 1; filter: none; object-position: center 20%; }

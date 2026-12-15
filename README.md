@@ -3,7 +3,7 @@
 Sito statico (solo HTML e CSS, nessun JavaScript) per Terme Val d'Ombra.
 
 - `index.html` — landing page
-- `missione.html` — La nostra missione
+- `missione.html` — La nostra missione (non collegata, tenuta da parte)
 - `staff.html` — Staff
 - `css/style.css` — stile condiviso
 
