@@ -702,6 +702,72 @@ p { margin: 0 0 1.2em; }
   letter-spacing: .08em;
 }
 
+/* ---------- Recensioni ---------- */
+
+.reviews {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-top: 1px solid var(--line);
+}
+
+.review {
+    padding: 3rem 3rem 3rem 0;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.4rem;
+}
+
+    .review:nth-child(even) {
+        padding-left: 3rem;
+        padding-right: 0;
+        border-left: 1px solid var(--line);
+    }
+
+.review__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+}
+
+.review__author {
+    font-family: var(--serif);
+    font-size: 1.55rem;
+    font-weight: 400;
+    color: var(--ink);
+}
+
+.review__date {
+    display: block;
+    font-size: .68rem;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-top: .25rem;
+}
+
+.review__stars {
+    color: var(--gold);
+    letter-spacing: .18em;
+    font-size: .95rem;
+    white-space: nowrap;
+}
+
+.review__text {
+    color: var(--ink-soft);
+    font-size: .98rem;
+    line-height: 1.75;
+    margin: 0;
+}
+
+.review__text--caps {
+    font-size: .86rem;
+    letter-spacing: .03em;
+    line-height: 1.7;
+}
+
 /* ---------- Animazioni ---------- */
 
 @keyframes slowZoom { from { transform: scale(1.12); } to { transform: scale(1); } }
@@ -763,6 +829,15 @@ p { margin: 0 0 1.2em; }
   .nav__toggle:checked + .nav__burger span { opacity: 0; }
   .nav__toggle:checked + .nav__burger::before { transform: translateY(.6rem) rotate(45deg); }
   .nav__toggle:checked + .nav__burger::after { transform: translateY(-.6rem) rotate(-45deg); }
+    .reviews {
+        grid-template-columns: 1fr;
+    }
+
+    .review, .review:nth-child(even) {
+        padding: 2.4rem 0;
+        border-left: 0;
+    }
+
 }
 
 @media (max-width: 600px) {
@@ -772,3 +847,5 @@ p { margin: 0 0 1.2em; }
   .intro__stats { grid-template-columns: 1fr; gap: 1.6rem; }
   .brand__name small { display: none; }
 }
+
+
